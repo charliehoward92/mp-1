@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#page-wrapper{
+    text-align: center;
+    background-color: beige;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+}
+
+header, footer{
+    background-color: darkseagreen;
+}
+
+#output{
+    margin-left: 3vw;
+}
+
+h1{
+    background-color: darkseagreen;
+    padding: 4vh 0;
+    margin-bottom: 3vh;
+    border: solid black 3px;
+    font-size: calc(2px + 5vh);
+}
+
+#first-number, #second-number, #output{
+    margin-bottom: 3vh;
+    padding: 5vh 0;
+    text-align: center;
+    width: 75%;
+    font-size: calc(2px + 3.3vh);
+    border: solid green 5px;
+    text-decoration: red;
+    background-color: lightgreen;
+}
+
+button{
+    margin-bottom: 2vh;
+    padding: 2vh 2vw;
+    background-color: lightgreen;
+    color: red;
+    border: solid green 3px;
+    font-size: calc(2px + 2.8vh);
+}
+
+nav{
+    margin-left: 20%;
+}
+
+main{
+    margin-left: 20%;
+    background-color: beige;
+    height: 100vh;
+}
+
+@media screen and (max-width: 750px) {
+
+    #container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #page-wrapper {
+        text-align: center;
+        background-color: beige;
+    }
+
+    h1 {
+        background-color: darkseagreen;
+        padding: 4vh 0;
+        margin-bottom: 3vh;
+        border: solid black 3px;
+        font-size: calc(2px + 5vh);
+    }
+
+    main {
+        display: inline;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    #first-number, #second-number, #output {
+        margin-bottom: 3vh;
+        margin-left: 2vh;
+        margin-right: 2vh;
+        padding: 3vh 0;
+        width: 50%;
+        text-align: center;
+        font-size: calc(2px + 3.3vh);
+        border: solid green 5px;
+        text-decoration: red;
+        background-color: lightgreen;
+    }
+
+    #output{
+        margin-left: 20vw;
+    }
+
+    button{
+        margin-bottom: 2vh;
+        padding: 2vh 2vw;
+        background-color: lightgreen;
+        color: red;
+        border: solid green 3px;
+        font-size: calc(2px + 2.8vh);
+    }
+}
